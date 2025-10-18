@@ -1,0 +1,7 @@
+streamlit>=1.30
+pandas>=1.5
+rapidfuzz>=3.0
+python-dateutil>=2.8
+python-dotenv>=1.0
+snscrape>=0.7.0
+telethon>=1.29
